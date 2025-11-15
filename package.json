@@ -1,0 +1,19 @@
+{
+  "name": "devtinder",
+  "version": "1.0.0",
+  "description": "tinder for devs project",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node src/app.js",
+    "start": "nodemon src/app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "javaScript"
+  ],
+  "author": "Lochan Gowda",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
